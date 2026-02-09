@@ -1,0 +1,15 @@
+artifact_uri: file:///home/sagemaker-user/cifar10_cpu_pipeline/mlruns/501603148537651639/550a11d363c74a11baaadb325a44b48a/artifacts
+end_time: 1770678075372
+entry_point_name: ''
+experiment_id: '501603148537651639'
+lifecycle_stage: active
+run_id: 550a11d363c74a11baaadb325a44b48a
+run_name: cifar10_cpu_baseline
+run_uuid: 550a11d363c74a11baaadb325a44b48a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770678040715
+status: 3
+tags: []
+user_id: sagemaker-user
