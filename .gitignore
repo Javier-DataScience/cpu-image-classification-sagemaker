@@ -1,0 +1,13 @@
+
+# Data
+data/
+
+# MLflow
+mlruns/
+
+# Models
+models/*.pth
+models/*.pt
+
+# Python cache
+__pycache__/
